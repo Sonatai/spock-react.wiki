@@ -1,7 +1,9 @@
 If you want to add a new page, you must create a new Markdown or Custom page in the `pages folder`. In addition, you must import the page in `App.tsx` and create a new route. The last step is to add the new page to the navigation.
 
 You find the [pages folder](https://github.com/Sonatai/spock-react/tree/main/src/pages) in `root > src > pages`.
+
 You find the [App.tsx](https://github.com/Sonatai/spock-react/blob/main/src/App.tsx) in `root > src > App.tsx`. 
+
 You find the [Navigation](https://github.com/Sonatai/spock-react/blob/main/src/components/MainNav/MainNav.tsx) in `root > src > components > MainNav.tsx`.
 
 ## How to add a new markdown page
