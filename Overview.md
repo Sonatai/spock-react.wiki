@@ -1,4 +1,3 @@
-# Overview
 Spock React is intended to provide an easy way to generate complete documentation from a Spock test suite.
 
 ## Motivation
