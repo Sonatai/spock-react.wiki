@@ -1,4 +1,4 @@
-If you want to add a new page, you must create a new Markdown or Custom page in the pages folder. In addition, you must import the page in App.tsx and create a new route.
+If you want to add a new page, you must create a new Markdown or Custom page in the `pages folder`. In addition, you must import the page in `App.tsx` and create a new route.
 
 You find the pages folder in `root > src > pages`.
 You find the App.tsx in `root > src > App.tsx`. 
