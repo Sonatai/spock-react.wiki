@@ -1,15 +1,14 @@
 # Overview
-Spock React soll eine einfache Möglichkeit bieten aus einer Spock Testsuit eine vollstände Dokumentation zu generieren.
+Spock React is intended to provide an easy way to generate complete documentation from a Spock test suite.
 
 ## Motivation
-Mein Ziel war es, dass mein Freund eine Documentationsseite mittels seiner Testsuit generieren kann. Meistens ist das Schreiben von Docu eine zache Sache und viele Entwickler - einschließlich mich - sind jetzt nicht soo begeistert dabei. Dennoch ist Docu eine wichtige Sache, so wie auch Tests. Gut geschriebene Tests decken viele Funktionalitäten ab => daraus resultierend könnten wir eine technische Docu ableiten. Mit zusätzlichen Featuren können wir die technische Docu weiter aufwärten.
+My goal was to allow my friend to generate a documentation page using his testsuit. Most of the time, writing documentation is a tedious task and many developers - including me - are not that enthusiastic about it. However, documentation is an important thing, as are tests. Well written tests cover many functionalities => from that we could derive a technical documentation. With additional features we can enhance the technical documentation.
 
-Und das ist Ziel von diesem Projekt. Zwei wichtige Sachen verbinden und so den Aufwand für einen Entwickler minimieren.
+And that is the goal of this project. To combine two important things and thus minimize the effort for a developer.
 
-Dieses Projekt bietet ein Template Webseite, die auf Github gehostet und verwaltet werden kann. Zur Zeit (stand 12.2023) gibt es ein Design - dies soll in der Zukunft erweitert werden! Ziel ist es aber in V1 alle basic feature zu implementieren und eine ordenteliche Docu Webpage anzubieten. Später soll die Webseite immer mehr erweitert werden 🤟
+This project provides a template website that can be hosted and managed on Github. At the moment (as of 12.2023) there is one design - this will be extended in the future! However, the goal is to implement all basic features in V1 and to offer a standardized documentation webpage. Later the website will be expanded more and more 🤟
 
 ## How it works
-
 Spock-React dynamically serves Spock test reports and makes them browsable, effectively turning your Spock test suite into living documentation, on the fly.
 
 It is based on the [Spock Reports](https://github.com/renatoathaydes/spock-reports) plugin and a set of [template files](spock-conf/templates) that are used to generate raw (test report) json files every time a test run is executed on your project. You can then use Spock-React to point to the location of these json files, and it will fetch them and generate a documentation website complete with examples and code snippets on the fly.
@@ -17,9 +16,6 @@ It is based on the [Spock Reports](https://github.com/renatoathaydes/spock-repor
 So every time you run your tests and the json files are updated, the documentation website will be updated as well because it is served dynamically.
 
 ## Getting Started
-
-## Getting Started
-
 First of all you need to [fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo?tool=cli&platform=windows) this repository.
 
 Two parts must be set up:
