@@ -4,10 +4,10 @@ You find the [pages folder](https://github.com/Sonatai/spock-react/tree/main/src
 You find the [App.tsx](https://github.com/Sonatai/spock-react/blob/main/src/App.tsx) in `root > src > App.tsx`. 
 
 ## How to add a new markdown page
-Im pages - Ordner erstellt du ein neue Markdown Datei:
+Create a new Markdown file in the pages folder:
 ![image](https://github.com/Sonatai/spock-react/assets/11456320/b5b9009d-256d-401e-b276-6afc7bedacfc)
 
-Es wird das gängige Github Markdown unterstützt. Zusätzlich muss du in der App.tsx die Markdown Datei importieren, eine neue Route anlegen und die Markdown Datei der MarkdownPage-Komponente übergeben:
+The common Github Markdown is supported. In addition, you must import the Markdown file in the App.tsx, create a new route and pass the Markdown file to the MarkdownPage component:
 
 Import as:
 ```tsx
