@@ -9,15 +9,22 @@ Im pages - Ordner erstellt du ein neue Markdown Datei:
 
 Es wird das gängige Github Markdown unterstützt. Zusätzlich muss du in der App.tsx die Markdown Datei importieren, eine neue Route anlegen und die Markdown Datei der MarkdownPage-Komponente übergeben:
 
+Import as:
+```tsx
+import tableExample from './pages/example.md';
+```
+
+Add route as:
+
 ```tsx
 ...
-import tableExample from './pages/example.md';
-...
 <Routes>
+...
     <Route
       path="/example"
       element={<MarkdownPage filePath={tableExample} />}
      />
+...
 </Routes>
 ...
 ```
