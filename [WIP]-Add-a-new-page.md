@@ -68,4 +68,22 @@ Add route as:
 ...
 ```
 
-## Add page to navigation
+## Add new link to navigation
+The main navigation is defined in the MainNav component. A new entry should be wrapped from the NavLink component to have all styles and behaviors defined.
+
+You have two options. You can define a new section via h4 or you can add the new entry to an existing section.
+
+Adding a new section to `<div calssName="main"> </div>`:
+```tsx
+<h4>New Section</h4>
+<ul className="main_list">
+    <NavLink href="/getting-started/neural-networks-quickstart">
+      Neural Networks Quickstart
+    </NavLink>
+</ul>
+```
+
+It's importent that a new section is followed up by an unordered list (ul).
+If you don't want to add a new section than just add your entry to the existing unordered list 🙃
+
+So after you followed all the steps (add a new page > add a markdown page or add a custom page > add new link to navigation) you should see the new page in the navigation and be able to open it 🎉✨🎊
