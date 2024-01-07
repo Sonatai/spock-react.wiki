@@ -86,8 +86,11 @@ I encourage you to take a look at the `SpockConfig.groovy` file because there yo
 This is by default set to `./docs/spock`, but you can change it to whatever location you want. This is also the location where you will want the Spock-React website to look for the json files so that it can read them and generate the documentation!
 
 ### Frontend
+![nodejs](https://img.shields.io/badge/NodeJs-21.5.0-green) ![npm](https://img.shields.io/badge/npm-8.15.0-green) ![yarn](https://img.shields.io/badge/yarn-1.22.19-green)
 
-First, all dependencies must be installed. To do this, run the following command in a terminal in the root folder:
+As a prerequisite you have to install yarn and NodeJS (see version above). Normally npm will be install in the matching version - please check if the version match with above. 
+
+Then, all dependencies must be installed. To do this, run the following command in a terminal in the root folder:
 
 ```yarn
 yarn
