@@ -35,6 +35,7 @@ Add route as:
 
 ## How to add a new custom page
 Create a new component file in the pages folder:
+
 ![image](https://github.com/Sonatai/spock-react/assets/11456320/70e9e8e0-ce75-474f-af72-af76af68e8b6)
 
 Wrap your whole content into a CustomPage component:
