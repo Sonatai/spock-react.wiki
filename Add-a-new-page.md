@@ -8,6 +8,7 @@ You find the [Navigation](https://github.com/Sonatai/spock-react/blob/main/src/c
 
 ## How to add a new markdown page
 Create a new Markdown file in the pages folder:
+
 ![image](https://github.com/Sonatai/spock-react/assets/11456320/b5b9009d-256d-401e-b276-6afc7bedacfc)
 
 The common Github Markdown is supported. In addition, you must import the Markdown file in the App.tsx, create a new route and pass the Markdown file to the MarkdownPage component:
