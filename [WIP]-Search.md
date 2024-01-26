@@ -10,7 +10,7 @@ Pfad: ./src/components/Search/getSearchScore
 Der Such-Algorithmus zieht folgende Eigenschaften in betracht:
 | Eigenschaft | Gewichtung |
 |---|---|
-| className | |
-| title | |
-| narrative | |
-| features.id | | 
+| className | 1 + 0.25 * <search_word_score> + 1 * <word_score>   |
+| title | 1 + 0.25 * <search_word_score> + 1 * <word_score> |
+| narrative | 1 + 0.25 * <search_word_score> + 1 * <word_score> |
+| features.id | 0.25 * <search_word_score> + 1 * <word_score>  | 
