@@ -26,7 +26,7 @@ Der Such-Algorithmus zieht folgende Eigenschaften in betracht:
 
 Zu aller erst werden die strings bereinigt mittels der Function `normalizeString`. In der Funktion wird die Funktion `removeFillWords` aufgerufen. Es werden einige fill wörter entfernt, doppelte leerzeichen werden ebenfalls gelöscht sowie leere strings. Am Ende gibt die Funktion `normalizeString` einen neuen string wieder der bereinigt wurde und alle Wörter kleingeschrieben sind.
 
-Danach werden die scores für die einzelnen strings für `className`, `title` and `narrative` berechnet und summiert. Anschließend wird für die ExecutedFeatures die Scores berechnet und zum gesamt Score summiert. Am Ende wird pro Specification ein Score berechnet und zusätzlich werden auch alle Features mit ihrem Score mitgegeben. 
+Danach werden die scores für die einzelnen strings für `className`, `title` and `narrative` berechnet und summiert. Anschließend wird für die `ExecutedFeatures` die Scores berechnet und zum gesamt Score summiert. Am Ende wird pro Specification ein Score berechnet und zusätzlich werden auch alle Features mit ihrem Score mitgegeben. 
 
 Am Ende wird ein Array mit folgenden Schema zurück gegeben:
 ```ts
