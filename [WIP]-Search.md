@@ -19,6 +19,8 @@ Der `SearchButton` öffnet das Modal. Als Input erwartet es sich ein `dialog` vo
 
 **Look:**
 
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/6fd88ea7-f624-4065-bc4c-05128a667b98)
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/0ebd09c6-47c7-4435-b2c9-0d476008721e)
 
 ### SearchHits
 
@@ -28,9 +30,6 @@ Der `SearchButton` öffnet das Modal. Als Input erwartet es sich ein `dialog` vo
 
 **Looks:**
 
-![grafik](https://github.com/Sonatai/spock-react/assets/11456320/6fd88ea7-f624-4065-bc4c-05128a667b98)
-![grafik](https://github.com/Sonatai/spock-react/assets/11456320/0ebd09c6-47c7-4435-b2c9-0d476008721e)
-
 ### SearchInput
 
 **Look:**
@@ -39,12 +38,8 @@ Der `SearchButton` öffnet das Modal. Als Input erwartet es sich ein `dialog` vo
 Der `SearchFooter` gibt die Möglichkeit extra Informationen bereit zu stellen. Per Default zeigt es eine Verlinkung zum GIthub Repo, eine Verlinkung zum Profile und eine Verlinkung zu einer Project Page. Diese sind in der `./environment.json` hinterlegt.
 
 **Look:** 
-
-
-
-
-
-
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/c7e60b05-4025-4d15-9efb-58d3da72c710)
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/290cca4e-6ab9-4fd2-8deb-8fa0c5e6e02c)
 
 ## Search Algorithm
 Path: ./src/components/Search/getSearchScore
