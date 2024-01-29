@@ -13,9 +13,9 @@ Pfad: ./src/components/Search/getSearchScore
 Der Such-Algorithmus zieht folgende Eigenschaften in betracht:
 | Eigenschaft | Gewichtung |
 |---|---|
-| className | 1 + Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length   |
-| title | 1 + Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length  |
-| narrative | 1 + Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length  |
+| className | 1 * <found_search_term> + Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length   |
+| title | 1 * <found_search_term> + Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length  |
+| narrative | 1 * <found_search_term> + Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length  |
 | features.id | Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length | 
 
 `sentence` = className || title || narrative || features.id
