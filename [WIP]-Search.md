@@ -19,10 +19,30 @@ Der `SearchButton` öffnet das Modal. Als Input erwartet es sich ein `dialog` vo
 
 **Look:**
 
+
+### SearchHits
+
+**Looks:**
+
+#### SearchCard
+
+**Looks:**
+
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/6fd88ea7-f624-4065-bc4c-05128a667b98)
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/0ebd09c6-47c7-4435-b2c9-0d476008721e)
 
-### 
+### SearchInput
+
+**Look:**
+
+### SearchFooter
+Der `SearchFooter` gibt die Möglichkeit extra Informationen bereit zu stellen. Per Default zeigt es eine Verlinkung zum GIthub Repo, eine Verlinkung zum Profile und eine Verlinkung zu einer Project Page. Diese sind in der `./environment.json` hinterlegt.
+
+**Look:** 
+
+
+
+
 
 
 
