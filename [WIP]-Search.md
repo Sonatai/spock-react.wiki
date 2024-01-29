@@ -1,13 +1,18 @@
 The search currently consists of two parts:
-
 The search component and the search algorithm. 
-
 Later, I may offer a connection to a search provider (e.g. Algolia).
 
 ## Search Component
 Path: ./src/components/Search
 
+Die Such-Komponente ist eine Composition aus meheren Komponenten. `Search` ist die Hauptkomponente, die von der `MainNav` Komponente konsumiert wird. `Search` erwartet eine Summery als Input.
 
+**Look:**
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/9d6eb9da-1e68-472e-9754-69814958d193)
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/99f64b01-80d6-4b3a-94bc-27b9df861703)
+
+
+###  
 
 ## Search Algorithm
 Path: ./src/components/Search/getSearchScore
