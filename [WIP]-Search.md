@@ -20,6 +20,8 @@ Der Such-Algorithmus zieht folgende Eigenschaften in betracht:
 
 `sentence` = className || title || narrative || features.id
 
+`found_search_term` = search term found in sentence
+
 `found_search_word` = each search word in a search term that is found in the sentence
 
 `found_word` = each word in a sentence that is found in the search term
