@@ -8,6 +8,7 @@ Path: ./src/components/Search
 Die Such-Komponente ist eine Composition aus meheren Komponenten. `Search` ist die Hauptkomponente, die von der `MainNav` Komponente konsumiert wird. `Search` erwartet eine Summery als Input.
 
 **Look:**
+
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/9d6eb9da-1e68-472e-9754-69814958d193)
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/99f64b01-80d6-4b3a-94bc-27b9df861703)
 
@@ -17,6 +18,7 @@ Die Such-Komponente ist eine Composition aus meheren Komponenten. `Search` ist d
 Der `SearchButton` öffnet das Modal. Als Input erwartet es sich ein `dialog` vom Modal.
 
 **Look:**
+
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/6fd88ea7-f624-4065-bc4c-05128a667b98)
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/0ebd09c6-47c7-4435-b2c9-0d476008721e)
 
