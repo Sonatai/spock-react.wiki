@@ -1,17 +1,19 @@
-Die Suche setzt sich aktuell aus zwei Teilen zusammen:
-Die Such-Komponente und den Such-Algorithmus. 
-Später werde ich noch eine Anbindung zu einem Suchanbieter (z.B. Algolia) anbieten.
+The search currently consists of two parts:
+
+The search component and the search algorithm. 
+
+Later, I may offer a connection to a search provider (e.g. Algolia).
 
 ## Search Component
-Pfad: ./src/components/Search
+Path: ./src/components/Search
 
 
 
 ## Search Algorithm
-Pfad: ./src/components/Search/getSearchScore
+Path: ./src/components/Search/getSearchScore
 
-Der Such-Algorithmus zieht folgende Eigenschaften in betracht:
-| Eigenschaft | Gewichtung |
+The search algorithm takes the following properties into consideration:
+| Property | Weighting|
 |---|---|
 | className | 1 * <found_search_term> + Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length   |
 | title | 1 * <found_search_term> + Sum(0.25 * <found_search_word>) / <found_search_word>.length + Sum(1 * <found_word>) / <found_word>.length  |
@@ -26,11 +28,11 @@ Der Such-Algorithmus zieht folgende Eigenschaften in betracht:
 
 `found_word` = each word in a sentence that is found in the search term
 
-Zu aller erst werden die strings bereinigt mittels der Function `normalizeString`. In der Funktion wird die Funktion `removeFillWords` aufgerufen. Es werden einige fill wörter entfernt, doppelte leerzeichen werden ebenfalls gelöscht sowie leere strings. Am Ende gibt die Funktion `normalizeString` einen neuen string wieder der bereinigt wurde und alle Wörter kleingeschrieben sind.
+Firstly, the strings are cleaned up using the function `normalizeString`. The function `removeFillWords` is called. Some fill words are removed, duplicate spaces are also deleted as well as empty strings. At the end, the function `normalizeString` returns a new string that has been cleaned up and all words are in lower case.
 
-Danach werden die scores für die einzelnen strings für `className`, `title` and `narrative` berechnet und summiert. Anschließend wird für die `ExecutedFeatures` die Scores berechnet und zum gesamt Score summiert. Am Ende wird pro Specification ein Score berechnet und zusätzlich werden auch alle Features mit ihrem Score mitgegeben. 
+The scores for the individual strings for `className`, `title` and `narrative` are then calculated and summed up. Then the scores for the `ExecutedFeatures` are calculated and added up to the total score. At the end, a score is calculated for each specification and all features are also provided with their score. 
 
-Am Ende wird ein Array mit folgenden Schema zurück gegeben:
+At the end, an array with the following scheme is returned:
 ```ts
     interface IScore {
         id: string;
