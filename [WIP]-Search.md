@@ -5,7 +5,8 @@ Later, I may offer a connection to a search provider (e.g. Algolia).
 ## Search Component
 Path: ./src/components/Search
 
-Die Such-Komponente ist eine Composition aus meheren Komponenten. `Search` ist die Hauptkomponente, die von der `MainNav` Komponente konsumiert wird. `Search` erwartet eine Summery als Input.
+The search component is a composition of several components. `Search` is the main component, which is consumed by the `MainNav` component.
+It takes `summary` as input.  
 
 **Look:**
 
@@ -15,18 +16,16 @@ Die Such-Komponente ist eine Composition aus meheren Komponenten. `Search` ist d
 
 ### SearchButton
 
-Der `SearchButton` öffnet das Modal. 
-
-Als Input erwartet es sich ein `dialog` vom Modal.
+`SearchButton` opens the modal. 
+It expects a `dialog` from the modal as input.
 
 **Look:**
 
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/6fd88ea7-f624-4065-bc4c-05128a667b98) ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/0ebd09c6-47c7-4435-b2c9-0d476008721e)
 
 ### SearchInput
-`SearchInput` nimmt den Suchterm entegegen und resetet die SerachHits, sobald ein neuer Input gesetzt oder der Input gelöscht wird. 
-
-Als Input nimmt es `summary`, `setSearchInput`, `searchInput` und `setSearchHits`. 
+`SearchInput` accepts the search term and resets SearchHits as soon as a new input is set or the input is deleted. 
+It takes `summary`, `setSearchInput`, `searchInput` and `setSearchHits` as input. 
 
 **Look:**
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/9dfb808e-a530-4721-a81d-616dba92cdd6)
@@ -47,7 +46,7 @@ Als Input nimmt es `summary`, `setSearchInput`, `searchInput` und `setSearchHits
 
 
 ### SearchFooter
-Der `SearchFooter` gibt die Möglichkeit extra Informationen bereit zu stellen. Per Default zeigt es eine Verlinkung zum GIthub Repo, eine Verlinkung zum Profile und eine Verlinkung zu einer Project Page. Diese sind in der `./environment.json` hinterlegt.
+`SearchFooter` gives the possibility to provide extra information. By default, it shows a link to the GIthub repo, a link to the profile and a link to a project page. These are stored in the `./environment.json`.
 
 **Look:** 
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/c7e60b05-4025-4d15-9efb-58d3da72c710)
