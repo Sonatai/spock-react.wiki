@@ -32,7 +32,8 @@ It takes `summary`, `setSearchInput`, `searchInput` and `setSearchHits` as input
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/3a675d17-b3f7-437e-a523-0fb9127ff2ff)
 
 ### SearchHits
-`SearchHits` 
+`SearchHits`maps the search hits as `SearchCards` or if no search hits could found, it shows an info text.
+It takes `searchHits`, `setSearchHits`, `setSearchInput`, `dialog `, and `summary` as input.
 
 **Looks:**
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/75a06272-904a-49ff-bad0-60d2d1ab454c)
@@ -40,6 +41,8 @@ It takes `summary`, `setSearchInput`, `searchInput` and `setSearchHits` as input
 
 
 #### SearchCard
+Each search hit will be wrapped in a `SearchCard`. If you click on a `SearchCard`, then you will be navigated to the feature pages. On click it will also reset the search hits and the search input.
+It takes `onClick`, `hit`, `spec`, and `feature` as input.
 
 **Looks:**
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/5e6a68a8-3a96-4cc4-b903-edf294c2949c)
