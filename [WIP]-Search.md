@@ -15,23 +15,36 @@ Die Such-Komponente ist eine Composition aus meheren Komponenten. `Search` ist d
 
 ### SearchButton
 
-Der `SearchButton` öffnet das Modal. Als Input erwartet es sich ein `dialog` vom Modal.
+Der `SearchButton` öffnet das Modal. 
+
+Als Input erwartet es sich ein `dialog` vom Modal.
 
 **Look:**
 
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/6fd88ea7-f624-4065-bc4c-05128a667b98) ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/0ebd09c6-47c7-4435-b2c9-0d476008721e)
 
+### SearchInput
+`SearchInput` nimmt den Suchterm entegegen und resetet die SerachHits, sobald ein neuer Input gesetzt oder der Input gelöscht wird. 
+
+Als Input nimmt es `summary`, `setSearchInput`, `searchInput` und `setSearchHits`. 
+
+**Look:**
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/9dfb808e-a530-4721-a81d-616dba92cdd6)
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/3a675d17-b3f7-437e-a523-0fb9127ff2ff)
+
 ### SearchHits
 
+
 **Looks:**
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/75a06272-904a-49ff-bad0-60d2d1ab454c)
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/b58d7cfb-9633-4d7f-b4c8-e11da7714bcf)
+
 
 #### SearchCard
 
 **Looks:**
+![grafik](https://github.com/Sonatai/spock-react/assets/11456320/5e6a68a8-3a96-4cc4-b903-edf294c2949c)
 
-### SearchInput
-
-**Look:**
 
 ### SearchFooter
 Der `SearchFooter` gibt die Möglichkeit extra Informationen bereit zu stellen. Per Default zeigt es eine Verlinkung zum GIthub Repo, eine Verlinkung zum Profile und eine Verlinkung zu einer Project Page. Diese sind in der `./environment.json` hinterlegt.
