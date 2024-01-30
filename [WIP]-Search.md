@@ -6,6 +6,7 @@ Later, I may offer a connection to a search provider (e.g. Algolia).
 Path: ./src/components/Search
 
 The search component is a composition of several components. `Search` is the main component, which is consumed by the `MainNav` component.
+
 It takes `summary` as input.  
 
 **Look:**
@@ -17,6 +18,7 @@ It takes `summary` as input.
 ### SearchButton
 
 `SearchButton` opens the modal. 
+
 It expects a `dialog` from the modal as input.
 
 **Look:**
@@ -25,6 +27,7 @@ It expects a `dialog` from the modal as input.
 
 ### SearchInput
 `SearchInput` accepts the search term and resets SearchHits as soon as a new input is set or the input is deleted. 
+
 It takes `summary`, `setSearchInput`, `searchInput` and `setSearchHits` as input. 
 
 **Look:**
@@ -33,6 +36,7 @@ It takes `summary`, `setSearchInput`, `searchInput` and `setSearchHits` as input
 
 ### SearchHits
 `SearchHits`maps the search hits as `SearchCards` or if no search hits could found, it shows an info text.
+
 It takes `searchHits`, `setSearchHits`, `setSearchInput`, `dialog `, and `summary` as input.
 
 **Looks:**
@@ -42,6 +46,7 @@ It takes `searchHits`, `setSearchHits`, `setSearchInput`, `dialog `, and `summar
 
 #### SearchCard
 Each search hit will be wrapped in a `SearchCard`. If you click on a `SearchCard`, then you will be navigated to the feature pages. On click it will also reset the search hits and the search input.
+
 It takes `onClick`, `hit`, `spec`, and `feature` as input.
 
 **Looks:**
@@ -49,7 +54,9 @@ It takes `onClick`, `hit`, `spec`, and `feature` as input.
 
 
 ### SearchFooter
-`SearchFooter` gives the possibility to provide extra information. By default, it shows a link to the GIthub repo, a link to the profile and a link to a project page. These are stored in the `./environment.json`.
+`SearchFooter` gives the possibility to provide extra information. By default, it shows a link to the GIthub repo, a link to the profile and a link to a project page. 
+
+These are stored in the `./environment.json`.
 
 **Look:** 
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/c7e60b05-4025-4d15-9efb-58d3da72c710)
