@@ -31,6 +31,7 @@ It expects a `dialog` from the modal as input.
 It takes `summary`, `setSearchInput`, `searchInput` and `setSearchHits` as input. 
 
 **Look:**
+
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/9dfb808e-a530-4721-a81d-616dba92cdd6)
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/3a675d17-b3f7-437e-a523-0fb9127ff2ff)
 
@@ -40,6 +41,7 @@ It takes `summary`, `setSearchInput`, `searchInput` and `setSearchHits` as input
 It takes `searchHits`, `setSearchHits`, `setSearchInput`, `dialog `, and `summary` as input.
 
 **Looks:**
+
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/75a06272-904a-49ff-bad0-60d2d1ab454c)
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/b58d7cfb-9633-4d7f-b4c8-e11da7714bcf)
 
@@ -50,6 +52,7 @@ Each search hit will be wrapped in a `SearchCard`. If you click on a `SearchCard
 It takes `onClick`, `hit`, `spec`, and `feature` as input.
 
 **Looks:**
+
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/5e6a68a8-3a96-4cc4-b903-edf294c2949c)
 
 
@@ -59,6 +62,7 @@ It takes `onClick`, `hit`, `spec`, and `feature` as input.
 These are stored in the `./environment.json`.
 
 **Look:** 
+
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/c7e60b05-4025-4d15-9efb-58d3da72c710)
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/290cca4e-6ab9-4fd2-8deb-8fa0c5e6e02c)
 
