@@ -32,7 +32,7 @@ It takes `summary`, `setSearchInput`, `searchInput` and `setSearchHits` as input
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/3a675d17-b3f7-437e-a523-0fb9127ff2ff)
 
 ### SearchHits
-
+`SearchHits` 
 
 **Looks:**
 ![grafik](https://github.com/Sonatai/spock-react/assets/11456320/75a06272-904a-49ff-bad0-60d2d1ab454c)
